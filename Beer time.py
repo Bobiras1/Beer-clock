@@ -13,9 +13,9 @@ labels = [
     "Fisher",
     "Stella",
     "Krusovice",
-    "Urquel",
+    "Urquell",
     "Tsingtao",
-    "Frangiscaner",
+    "Franziskaner",
     "Carib"
 ]
 
